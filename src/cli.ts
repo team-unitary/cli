@@ -190,7 +190,11 @@ async function gpus(ctx: Ctx) {
 }
 
 async function quote(ctx: Ctx) {
-  const l = pickListing(await listings(ctx.api), need(ctx.args.join(" "), 'Which GPU? For example: unitary quote 4090 --hours 2'), { ...filterOf(ctx.flags), includeBusy: true });
+  const query = need(ctx.args.join(" "), 'Which GPU? For example: unitary quote 4090 --hours 2');
+  const all = await listings(ctx.api);
+  // Price the machine a rent would get: a free one first, a busy one only when nothing is free.
+  const free = filterListings(all, { ...filterOf(ctx.flags), search: query }).length > 0;
+  const l = pickListing(all, query, { ...filterOf(ctx.flags), includeBusy: !free });
   const minutes = parseDuration(ctx.flags);
   const q = await publicApi<{ cost: string }>(ctx.api, "/v1/quote", { listingId: l.listingId, minutes });
   if (ctx.flags.json) return printJson({ gpu: l.gpu, listingId: l.listingId, minutes, cc: q.cost, usd: Number(q.cost) * USD_PER_CC });

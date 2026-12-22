@@ -18,7 +18,7 @@ One command picks the cheapest free machine that matches, shows the price, locks
 Needs Node.js 20 or newer.
 
 ```bash
-npm install -g github:team-unitary/cli
+npm install -g https://github.com/team-unitary/cli/archive/refs/heads/main.tar.gz
 unitary --help
 ```
 
@@ -250,6 +250,7 @@ If the platform ever went silent, you can still close a job yourself from your w
 ## Related
 
 - [`@unitary/sdk`](https://github.com/team-unitary/sdk): the same features from TypeScript.
+- [`@unitary/agent`](https://github.com/team-unitary/agent): an AI agent in your terminal that picks and rents the GPU for you.
 - [`@unitary/agent-kit`](https://github.com/team-unitary/agent-kit): tools that let an AI agent rent GPUs by itself.
 - [`unitary-mcp`](https://github.com/team-unitary/unitary-mcp): browse GPUs and prices from any MCP client.
 - Docs: https://unitary.cloud/docs
