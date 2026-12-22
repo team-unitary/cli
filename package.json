@@ -13,7 +13,7 @@
     "build": "node scripts/build.mjs",
     "typecheck": "tsc --noEmit",
     "test": "node --test test/*.test.ts",
-    "prepare": "npm run build"
+    "prepack": "npm run build"
   },
   "dependencies": {
     "viem": "^2.58.14"

@@ -17,4 +17,6 @@ jobs:
       - run: npm ci
       - run: npm run typecheck
       - run: npm run build
+      # dist/ is committed so that installing from GitHub needs no build step: it must match the sources.
+      - run: git diff --exit-code dist
       - run: npm test
