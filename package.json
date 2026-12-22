@@ -1,6 +1,6 @@
 {
   "name": "@unitary/cli",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Rent GPUs, host AI agents and use AI models on Unitary from the terminal. Paid per minute in Compute Credits on Robinhood Chain.",
   "type": "module",
   "bin": {
@@ -46,5 +46,5 @@
   "bugs": {
     "url": "https://github.com/team-unitary/cli/issues"
   },
-  "license": "UNLICENSED"
+  "license": "MIT"
 }

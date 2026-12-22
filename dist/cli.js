@@ -436,7 +436,7 @@ function duration(minutes) {
 }
 
 // src/cli.ts
-var VERSION = true ? "0.1.0" : "dev";
+var VERSION = true ? "0.1.1" : "dev";
 var HELP = `unitary ${VERSION}: rent GPUs, host AI agents and use AI models on Unitary.
 Paid in Compute Credits (CC) on Robinhood Chain. 1 CC is always $0.01.
 

@@ -264,4 +264,4 @@ npm run build     # writes dist/cli.js
 
 ## License
 
-Proprietary, all rights reserved. See [LICENSE](LICENSE).
+MIT. See [LICENSE](LICENSE).
